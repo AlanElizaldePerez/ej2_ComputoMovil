@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fondo_pantalla">#101E19</color>
+    <color name="superficie">#192E25</color>
+    <color name="superficie_elevada">#233D30</color>
+    <color name="inicio_degradado">#304D37</color>
+    <color name="borde_superficie">#496355</color>
+    <color name="acento">#E6C779</color>
+    <color name="sobre_acento">#281E07</color>
+    <color name="texto_principal">#FAF1D9</color>
+    <color name="texto_secundario">#BBCBBB</color>
+    <color name="aviso_error">#FFB4AA</color>
+    <color name="sobre_error">#501713</color>
+</resources>

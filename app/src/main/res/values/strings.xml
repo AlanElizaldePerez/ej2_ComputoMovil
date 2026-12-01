@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nombre_app">Hyrule Compendium</string>
+    <string name="introduccion_acceso">Sign in to explore the world of Breath of the Wild.</string>
+    <string name="etiqueta_correo">Email address</string>
+    <string name="etiqueta_contrasena">Password</string>
+    <string name="iniciar_sesion">Sign in</string>
+    <string name="error_correo_requerido">Enter your email address.</string>
+    <string name="error_correo_invalido">Enter a valid email address.</string>
+    <string name="error_contrasena_requerida">Enter your password.</string>
+    <string name="error_credenciales">The email or password is incorrect.</string>
+
+    <string name="titulo_categorias">Explore Hyrule</string>
+    <string name="categoria_criaturas">Creatures</string>
+    <string name="categoria_equipo">Equipment</string>
+    <string name="categoria_materiales">Materials</string>
+    <string name="categoria_monstruos">Monsters</string>
+    <string name="categoria_tesoro">Treasure</string>
+    <string name="volver">Go back</string>
+    <string name="cambiar_a_tema_claro">Switch to light theme</string>
+    <string name="cambiar_a_tema_oscuro">Switch to dark theme</string>
+
+    <string name="titulo_detalle">Entry details</string>
+    <string name="etiqueta_descripcion">Description</string>
+    <string name="descripcion_desconocida">No description is available.</string>
+    <string name="etiqueta_ubicaciones">Common locations</string>
+    <string name="ubicaciones_desconocidas">No known locations are listed.</string>
+    <string name="linea_ubicacion">• %1$s</string>
+    <string name="categoria_vacia">There are no entries in this category.</string>
+    <string name="cargando">Loading entries</string>
+    <string name="reintentar">Retry</string>
+    <string name="titulo_error">Unable to load</string>
+    <string name="error_conexion">Check your internet connection and try again.</string>
+    <string name="error_servidor">The compendium is temporarily unavailable. Please try again.</string>
+    <string name="error_no_encontrado">This entry could not be found in the compendium.</string>
+</resources>

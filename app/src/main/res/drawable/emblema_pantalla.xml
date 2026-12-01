@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape>
+            <corners android:radius="20dp" />
+            <solid android:color="@color/acento" />
+        </shape>
+    </item>
+    <item
+        android:drawable="@drawable/juego"
+        android:top="16dp"
+        android:end="16dp"
+        android:bottom="16dp"
+        android:start="16dp" />
+</layer-list>

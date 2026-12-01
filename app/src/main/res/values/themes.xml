@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HyruleWiki" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/acento</item>
+        <item name="colorOnPrimary">@color/sobre_acento</item>
+        <item name="colorSecondary">@color/texto_secundario</item>
+        <item name="colorOnSecondary">@color/fondo_pantalla</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/texto_principal</item>
+        <item name="colorSurfaceVariant">@color/superficie_elevada</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="colorOutline">@color/borde_superficie</item>
+        <item name="colorError">@color/aviso_error</item>
+        <item name="colorOnError">@color/sobre_error</item>
+        <item name="android:windowBackground">@color/fondo_pantalla</item>
+        <item name="android:colorAccent">@color/acento</item>
+    </style>
+
+    <style name="TextAppearance.Hyrule.Encabezado" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textColor">@color/texto_principal</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.Hyrule.Titulo" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/texto_principal</item>
+    </style>
+
+    <style name="TextAppearance.Hyrule.Cuerpo" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:textColor">@color/texto_secundario</item>
+    </style>
+
+    <style name="Widget.Hyrule.Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/superficie</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borde_superficie</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+</resources>
